@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "primekgagent"
-version = "0.2.1"
+version = "0.2.2"
 description = "Download the PrimeKG precision medicine knowledge graph once from Harvard Dataverse and query it on this computer: node lookup, neighbours and short paths between drugs, diseases, genes and phenotypes. No key needed."
 readme = "README.md"
 license = {text = "Apache-2.0"}
